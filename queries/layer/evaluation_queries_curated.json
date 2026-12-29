@@ -1,0 +1,1535 @@
+{
+  "Feed Ingredient Bank": [
+    {
+      "id": "C-FIB-001",
+      "query": "What is the crude protein content of maize?",
+      "type": "single-value",
+      "category": "Feed Ingredient Bank",
+      "difficulty": "L1",
+      "language": "en",
+      "expected_value": 8.8,
+      "breed": [
+        "Maize"
+      ],
+      "phase": null,
+      "expected_unit": "%",
+      "expected_behavior": "Maize crude protein content 8.8%.",
+      "expected_outputs": [
+        {
+          "id": "crude_protein",
+          "type": "number",
+          "value": 8.8,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-FIB-002",
+      "query": "What is the calcium content of limestone?",
+      "type": "single-value",
+      "category": "Feed Ingredient Bank",
+      "difficulty": "L1",
+      "language": "en",
+      "expected_value": 35.0,
+      "breed": [
+        "Limestone"
+      ],
+      "phase": null,
+      "expected_unit": "%",
+      "expected_behavior": "Limestone calcium content 35.0%.",
+      "expected_outputs": [
+        {
+          "id": "calcium",
+          "type": "number",
+          "value": 35.0,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-FIB-003",
+      "query": "What is the metabolizable energy of soybean meal 48% in kcal/kg?",
+      "type": "single-value",
+      "category": "Feed Ingredient Bank",
+      "difficulty": "L1",
+      "language": "en",
+      "expected_value": 2260.0,
+      "breed": [
+        "Soybean meal, oil < 5%, 48% protein + oil"
+      ],
+      "phase": null,
+      "expected_unit": "kcal/kg",
+      "expected_behavior": "Soybean meal 48% metabolizable energy 2260 kcal/kg.",
+      "expected_outputs": [
+        {
+          "id": "metabolizable_energy",
+          "type": "number",
+          "value": 2260.0,
+          "unit": "kcal/kg",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-FIB-004",
+      "query": "Which has higher metabolizable energy, maize or soft wheat? State both values.",
+      "type": "comparison",
+      "category": "Feed Ingredient Bank",
+      "difficulty": "L1",
+      "language": "en",
+      "expected_value": 3090.0,
+      "breed": [
+        "Maize",
+        "Wheat, soft"
+      ],
+      "phase": null,
+      "expected_unit": "kcal/kg",
+      "expected_behavior": "Maize 3090 kcal/kg; soft wheat 2860 kcal/kg; maize higher by 230 kcal/kg.",
+      "expected_outputs": [
+        {
+          "id": "maize_me",
+          "type": "number",
+          "value": 3090.0,
+          "unit": "kcal/kg",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "soft_wheat_me",
+          "type": "number",
+          "value": 2860.0,
+          "unit": "kcal/kg",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "higher_source",
+          "type": "choice",
+          "value": "maize",
+          "options": [
+            "maize",
+            "soft wheat"
+          ],
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-FIB-005",
+      "query": "Compare the crude protein of soybean meal 48% and canola meal. Which is higher and by how much?",
+      "type": "comparison",
+      "category": "Feed Ingredient Bank",
+      "difficulty": "L1",
+      "language": "en",
+      "expected_value": 11.6,
+      "breed": [
+        "Soybean meal, oil < 5%, 48% protein + oil",
+        "Canola meal, oil < 5%"
+      ],
+      "phase": null,
+      "expected_unit": "%",
+      "expected_behavior": "Soybean meal 48% CP 52.6%; canola meal 41.0%; soybean meal higher by 11.6 percentage points.",
+      "expected_outputs": [
+        {
+          "id": "soybean_meal_cp",
+          "type": "number",
+          "value": 52.6,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "canola_meal_cp",
+          "type": "number",
+          "value": 41.0,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "higher_source",
+          "type": "choice",
+          "value": "soybean meal 48%",
+          "options": [
+            "soybean meal 48%",
+            "canola meal"
+          ],
+          "required": true
+        },
+        {
+          "id": "difference",
+          "type": "number",
+          "value": 11.6,
+          "unit": "percentage points",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-FIB-006",
+      "query": "List three plant protein sources from the feed ingredient bank with crude protein above 30%. Cite exact CP values.",
+      "type": "open-ended",
+      "category": "Feed Ingredient Bank",
+      "difficulty": "L2",
+      "language": "en",
+      "breed": [],
+      "phase": null,
+      "expected_unit": "%",
+      "expected_behavior": "List any three plant-protein ingredients with CP above 30% and cite exact CP values, e.g., SBM48 52.6%, canola meal 41.0%, rapeseed meal 38.1%."
+    },
+    {
+      "id": "C-FIB-007",
+      "query": "Compare the SID lysine digestibility of maize and soybean meal 48%. What does this imply for formulation?",
+      "type": "open-ended",
+      "category": "Feed Ingredient Bank",
+      "difficulty": "L2",
+      "language": "en",
+      "breed": [
+        "Maize",
+        "Soybean meal, oil < 5%, 48% protein + oil"
+      ],
+      "phase": null,
+      "expected_unit": "%",
+      "expected_behavior": "Maize Lys SID 90%, SBM48 88%; absolute SID Lys 2.1 vs 25.3 g/kg as fed; SBM48 provides more SID lysine and is the more concentrated source.",
+      "expected_outputs": [
+        {
+          "id": "maize_sid_lys",
+          "type": "number",
+          "value": 90.0,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "sbm48_sid_lys",
+          "type": "number",
+          "value": 88.0,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "maize_sid_lys_absolute",
+          "type": "number",
+          "value": 2.1,
+          "unit": "g/kg",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "sbm48_sid_lys_absolute",
+          "type": "number",
+          "value": 25.3,
+          "unit": "g/kg",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "higher_absolute_source",
+          "type": "choice",
+          "value": "soybean meal 48%",
+          "options": [
+            "maize",
+            "soybean meal 48%"
+          ],
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-FIB-008",
+      "query": "Define metabolizable energy (ME). How does it differ from gross energy?",
+      "type": "definition",
+      "category": "Feed Ingredient Bank",
+      "difficulty": "L1",
+      "language": "en",
+      "breed": [],
+      "phase": null,
+      "expected_unit": null,
+      "expected_behavior": "Metabolizable energy (ME) is gross energy minus energy lost in feces, urine, and gaseous products; gross energy is the total chemical energy of feed before any digestion loss, so ME is lower than GE."
+    },
+    {
+      "id": "C-FIB-009",
+      "query": "玉米的粗蛋白含量是多少？",
+      "type": "single-value",
+      "category": "Feed Ingredient Bank",
+      "difficulty": "L1",
+      "language": "zh",
+      "expected_value": 8.8,
+      "breed": [
+        "Maize"
+      ],
+      "phase": null,
+      "expected_unit": "%",
+      "expected_behavior": "玉米粗蛋白含量 8.8%。",
+      "expected_outputs": [
+        {
+          "id": "crude_protein",
+          "type": "number",
+          "value": 8.8,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-FIB-010",
+      "query": "豆粕48和菜粕的代谢能各是多少？哪个更高？",
+      "type": "comparison",
+      "category": "Feed Ingredient Bank",
+      "difficulty": "L1",
+      "language": "zh",
+      "expected_value": 2260.0,
+      "breed": [
+        "Soybean meal, oil < 5%, 48% protein + oil",
+        "Rapeseed meal, oil < 5%"
+      ],
+      "phase": null,
+      "expected_unit": "kcal/kg",
+      "expected_behavior": "豆粕48 2260 kcal/kg；菜粕 1450 kcal/kg；豆粕48高 810 kcal/kg；接受 MJ/kg 换算。",
+      "expected_outputs": [
+        {
+          "id": "sbm48_me",
+          "type": "number",
+          "value": 2260.0,
+          "unit": "kcal/kg",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "rapeseed_meal_me",
+          "type": "number",
+          "value": 1450.0,
+          "unit": "kcal/kg",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "higher_source",
+          "type": "choice",
+          "value": "soybean meal 48%",
+          "options": [
+            "soybean meal 48%",
+            "rapeseed meal"
+          ],
+          "required": true
+        }
+      ]
+    }
+  ],
+  "Nutrient Requirements": [
+    {
+      "id": "C-NR-001",
+      "query": "What is the calcium requirement for Isa Brown in Lay I?",
+      "type": "single-value",
+      "category": "Nutrient Requirements",
+      "difficulty": "L1",
+      "language": "en",
+      "expected_value": 4.04,
+      "breed": [
+        "ISA Brown"
+      ],
+      "phase": "Lay I",
+      "expected_unit": "%",
+      "expected_behavior": "ISA Brown Lay I calcium requirement 4.04%.",
+      "expected_outputs": [
+        {
+          "id": "calcium_requirement",
+          "type": "number",
+          "value": 4.04,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-NR-002",
+      "query": "What is the SID methionine requirement for Isa Brown in Lay I?",
+      "type": "single-value",
+      "category": "Nutrient Requirements",
+      "difficulty": "L1",
+      "language": "en",
+      "expected_value": 0.36,
+      "breed": [
+        "ISA Brown"
+      ],
+      "phase": "Lay I",
+      "expected_unit": "%",
+      "expected_behavior": "ISA Brown Lay I SID methionine requirement 0.36%.",
+      "expected_outputs": [
+        {
+          "id": "sid_methionine_requirement",
+          "type": "number",
+          "value": 0.36,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-NR-003",
+      "query": "What is the crude protein requirement for Jinghong 1 in Layer I?",
+      "type": "single-value",
+      "category": "Nutrient Requirements",
+      "difficulty": "L1",
+      "language": "en",
+      "expected_value": 17.2,
+      "breed": [
+        "Jinghong 1 v3.0"
+      ],
+      "phase": "Layer I",
+      "expected_unit": "%",
+      "expected_behavior": "Jinghong 1 v3.0 Layer I crude protein requirement 17.2%.",
+      "expected_outputs": [
+        {
+          "id": "crude_protein_requirement",
+          "type": "number",
+          "value": 17.2,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-NR-004",
+      "query": "Compare calcium requirement: Isa Brown Lay I vs Lay III. Which is higher?",
+      "type": "comparison",
+      "category": "Nutrient Requirements",
+      "difficulty": "L1",
+      "language": "en",
+      "expected_value": 4.44,
+      "breed": [
+        "ISA Brown"
+      ],
+      "phase": "Lay I/Lay III",
+      "expected_unit": "%",
+      "expected_behavior": "Lay I 4.04%; Lay III 4.44%; Lay III higher by 0.40 percentage points.",
+      "expected_outputs": [
+        {
+          "id": "lay_i_calcium",
+          "type": "number",
+          "value": 4.04,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "lay_iii_calcium",
+          "type": "number",
+          "value": 4.44,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "higher_source",
+          "type": "choice",
+          "value": "Lay III",
+          "options": [
+            "Lay I",
+            "Lay III"
+          ],
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-NR-005",
+      "query": "Compare calcium requirement: Isa Brown vs Dawu Jinfeng, both in Lay I. Which is higher?",
+      "type": "comparison",
+      "category": "Nutrient Requirements",
+      "difficulty": "L1",
+      "language": "en",
+      "expected_value": 4.04,
+      "breed": [
+        "ISA Brown",
+        "Dawu Jinfeng"
+      ],
+      "phase": "Lay I",
+      "expected_unit": "%",
+      "expected_behavior": "ISA Brown 4.04%; Dawu Jinfeng 3.90%; ISA Brown higher by 0.14 percentage points.",
+      "expected_outputs": [
+        {
+          "id": "isa_brown_calcium",
+          "type": "number",
+          "value": 4.04,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "dawu_jinfeng_calcium",
+          "type": "number",
+          "value": 3.9,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "higher_source",
+          "type": "choice",
+          "value": "ISA Brown",
+          "options": [
+            "ISA Brown",
+            "Dawu Jinfeng"
+          ],
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-NR-006",
+      "query": "How does the calcium requirement for Isa Brown change from Developer through Lay III? State the Ca% for each phase.",
+      "type": "open-ended",
+      "category": "Nutrient Requirements",
+      "difficulty": "L2",
+      "language": "en",
+      "breed": [
+        "ISA Brown"
+      ],
+      "phase": "Developer-Lay III",
+      "expected_unit": "%",
+      "expected_behavior": "Developer 1.01%; Pre-Lay 2.52%; Lay I 4.04%; Lay II 4.24%; Lay III 4.44%.",
+      "expected_outputs": [
+        {
+          "id": "developer",
+          "type": "number",
+          "value": 1.01,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "pre_lay",
+          "type": "number",
+          "value": 2.52,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "lay_i",
+          "type": "number",
+          "value": 4.04,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "lay_ii",
+          "type": "number",
+          "value": 4.24,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "lay_iii",
+          "type": "number",
+          "value": 4.44,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-NR-007",
+      "query": "A feed ingredient has total lysine of 0.85% and SID lysine digestibility of 88%. What is the SID lysine content (in %)?",
+      "type": "single-value",
+      "category": "Nutrient Requirements",
+      "difficulty": "L2",
+      "language": "en",
+      "expected_value": 0.748,
+      "breed": [],
+      "phase": null,
+      "expected_unit": "%",
+      "expected_behavior": "0.85% total lysine × 88% SID = 0.748% SID lysine.",
+      "expected_outputs": [
+        {
+          "id": "sid_lysine",
+          "type": "number",
+          "value": 0.748,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-NR-008",
+      "query": "A diet has 0.45% total phosphorus and 0.30% phytate phosphorus. If phytase improves phytate P release by 50%, what is the effective available phosphorus?",
+      "type": "single-value",
+      "category": "Nutrient Requirements",
+      "difficulty": "L2",
+      "language": "en",
+      "expected_value": 0.3,
+      "breed": [],
+      "phase": null,
+      "expected_unit": "%",
+      "expected_behavior": "Non-phytate P = 0.45% − 0.30% = 0.15%; phytase releases 50% of phytate P = 0.15%; effective available P = 0.15% + 0.15% = 0.30%.",
+      "expected_outputs": [
+        {
+          "id": "effective_available_phosphorus",
+          "type": "number",
+          "value": 0.3,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-NR-009",
+      "query": "Define SID (Standardized Ileal Digestible) amino acids. Why is it preferred over total amino acids?",
+      "type": "definition",
+      "category": "Nutrient Requirements",
+      "difficulty": "L1",
+      "language": "en",
+      "breed": [],
+      "phase": null,
+      "expected_unit": null,
+      "expected_behavior": "SID (standardized ileal digestibility) is the proportion of dietary amino acid digested and absorbed after correcting for basal endogenous losses; it is preferred over total amino acids because it reflects the amino acid available to the bird."
+    },
+    {
+      "id": "C-NR-010",
+      "query": "大午金凤在产蛋I期的钙需要量是多少？",
+      "type": "single-value",
+      "category": "Nutrient Requirements",
+      "difficulty": "L1",
+      "language": "zh",
+      "expected_value": 3.9,
+      "breed": [
+        "Dawu Jinfeng"
+      ],
+      "phase": "Lay I",
+      "expected_unit": "%",
+      "expected_behavior": "大午金凤产蛋I期钙需要量 3.90%。",
+      "expected_outputs": [
+        {
+          "id": "calcium_requirement",
+          "type": "number",
+          "value": 3.9,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-NR-011",
+      "query": "大午金凤从产蛋I期到产蛋III期，钙需要量怎么变化？",
+      "type": "comparison",
+      "category": "Nutrient Requirements",
+      "difficulty": "L1",
+      "language": "zh",
+      "expected_value": 4.2,
+      "breed": [
+        "Dawu Jinfeng"
+      ],
+      "phase": "Lay I-Lay III",
+      "expected_unit": "%",
+      "expected_behavior": "产蛋I期 3.90%；产蛋III期 4.20%；钙需要量增加 0.30 个百分点。",
+      "expected_outputs": [
+        {
+          "id": "lay_i_calcium",
+          "type": "number",
+          "value": 3.9,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "lay_iii_calcium",
+          "type": "number",
+          "value": 4.2,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "direction",
+          "type": "choice",
+          "value": "increase",
+          "options": [
+            "increase",
+            "decrease",
+            "no change"
+          ],
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-NR-012",
+      "query": "大午金凤在产蛋I期的SID蛋氨酸需要量是多少？",
+      "type": "single-value",
+      "category": "Nutrient Requirements",
+      "difficulty": "L1",
+      "language": "zh",
+      "expected_value": 0.39,
+      "breed": [
+        "Dawu Jinfeng"
+      ],
+      "phase": "Lay I",
+      "expected_unit": "%",
+      "expected_behavior": "大午金凤产蛋I期 SID 蛋氨酸需要量 0.39%。",
+      "expected_outputs": [
+        {
+          "id": "sid_methionine_requirement",
+          "type": "number",
+          "value": 0.39,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    }
+  ],
+  "Performance Management": [
+    {
+      "id": "C-PM-001",
+      "query": "What is the hen-day production for Isa Brown at week 30?",
+      "type": "single-value",
+      "category": "Performance Management",
+      "difficulty": "L1",
+      "language": "en",
+      "expected_value": 95.5,
+      "breed": [
+        "ISA Brown"
+      ],
+      "phase": "week 30",
+      "expected_unit": "%",
+      "expected_behavior": "ISA Brown week 30 hen-day production 95.5%.",
+      "expected_outputs": [
+        {
+          "id": "hen_day_production",
+          "type": "number",
+          "value": 95.5,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-PM-002",
+      "query": "What is the egg weight for Hy-Line Brown at week 30?",
+      "type": "single-value",
+      "category": "Performance Management",
+      "difficulty": "L1",
+      "language": "en",
+      "expected_value": 61.3,
+      "breed": [
+        "Hy-Line Brown"
+      ],
+      "phase": "week 30",
+      "expected_unit": "g",
+      "expected_behavior": "Hy-Line Brown week 30 egg weight 61.3 g.",
+      "expected_outputs": [
+        {
+          "id": "egg_weight",
+          "type": "number",
+          "value": 61.3,
+          "unit": "g",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-PM-003",
+      "query": "Compare hen-day production: Isa Brown week 30 vs Hy-Line Brown week 30. Which is higher?",
+      "type": "comparison",
+      "category": "Performance Management",
+      "difficulty": "L1",
+      "language": "en",
+      "expected_value": 95.7,
+      "breed": [
+        "ISA Brown",
+        "Hy-Line Brown"
+      ],
+      "phase": "week 30",
+      "expected_unit": "%",
+      "expected_behavior": "ISA Brown 95.5%; Hy-Line Brown 95.7%; Hy-Line Brown higher by 0.2 percentage points.",
+      "expected_outputs": [
+        {
+          "id": "isa_brown_hen_day",
+          "type": "number",
+          "value": 95.5,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "hyline_brown_hen_day",
+          "type": "number",
+          "value": 95.7,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "higher_source",
+          "type": "choice",
+          "value": "Hy-Line Brown",
+          "options": [
+            "ISA Brown",
+            "Hy-Line Brown"
+          ],
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-PM-004",
+      "query": "Compare daily feed intake: Isa Brown week 30 vs Hy-Line Brown week 30.",
+      "type": "comparison",
+      "category": "Performance Management",
+      "difficulty": "L1",
+      "language": "en",
+      "expected_value": 113.0,
+      "breed": [
+        "ISA Brown",
+        "Hy-Line Brown"
+      ],
+      "phase": "week 30",
+      "expected_unit": "g/d",
+      "expected_behavior": "ISA Brown 112 g/day; Hy-Line Brown 113 g/day; Hy-Line Brown higher by 1 g/day.",
+      "expected_outputs": [
+        {
+          "id": "isa_brown_feed_intake",
+          "type": "number",
+          "value": 112.0,
+          "unit": "g/d",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "hyline_brown_feed_intake",
+          "type": "number",
+          "value": 113.0,
+          "unit": "g/d",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "higher_source",
+          "type": "choice",
+          "value": "Hy-Line Brown",
+          "options": [
+            "ISA Brown",
+            "Hy-Line Brown"
+          ],
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-PM-005",
+      "query": "Track the body weight of Isa Brown pullets at week 5, 10, and 15. What is the weight at each point?",
+      "type": "open-ended",
+      "category": "Performance Management",
+      "difficulty": "L2",
+      "language": "en",
+      "breed": [
+        "ISA Brown"
+      ],
+      "phase": "weeks 5/10/15",
+      "expected_unit": "g",
+      "expected_behavior": "Week 5 370 g; week 10 894.5 g; week 15 1307.5 g.",
+      "expected_outputs": [
+        {
+          "id": "week_5_weight",
+          "type": "number",
+          "value": 370.0,
+          "unit": "g",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "week_10_weight",
+          "type": "number",
+          "value": 894.5,
+          "unit": "g",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "week_15_weight",
+          "type": "number",
+          "value": 1307.5,
+          "unit": "g",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-PM-006",
+      "query": "Isa Brown at week 30: feed intake 112 g/day, Ca requirement 4.04%. Estimate daily calcium intake in mg/hen/day. Is it sufficient for eggshell (~4000 mg/day)?",
+      "type": "open-ended",
+      "category": "Performance Management",
+      "difficulty": "L3",
+      "language": "en",
+      "expected_value": 4525.0,
+      "breed": [
+        "ISA Brown"
+      ],
+      "phase": "week 30",
+      "expected_unit": "mg/hen/day",
+      "expected_behavior": "Daily calcium intake = 112 g × 4.04% = 4.525 g/day = 4,525 mg/hen/day; sufficient for the ~4,000 mg/day eggshell estimate.",
+      "expected_outputs": [
+        {
+          "id": "daily_calcium_intake",
+          "type": "number",
+          "value": 4525.0,
+          "unit": "mg/hen/day",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "sufficient_for_eggshell",
+          "type": "boolean",
+          "value": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-PM-007",
+      "query": "Isa Brown at week 30: hen-day production 95.5%, average egg weight 61.5g. Calculate egg mass in g/hen/day.",
+      "type": "single-value",
+      "category": "Performance Management",
+      "difficulty": "L2",
+      "language": "en",
+      "expected_value": 58.7,
+      "breed": [
+        "ISA Brown"
+      ],
+      "phase": "week 30",
+      "expected_unit": "g/hen/day",
+      "expected_behavior": "Egg mass = 95.5% × 61.5 g = 58.7 g/hen/day.",
+      "expected_outputs": [
+        {
+          "id": "egg_mass",
+          "type": "number",
+          "value": 58.7,
+          "unit": "g/hen/day",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-PM-008",
+      "query": "Define hen-day egg production. How is it calculated?",
+      "type": "definition",
+      "category": "Performance Management",
+      "difficulty": "L1",
+      "language": "en",
+      "breed": [],
+      "phase": null,
+      "expected_unit": null,
+      "expected_behavior": "Hen-day egg production = (eggs laid per day ÷ number of live hens) × 100%."
+    },
+    {
+      "id": "C-PM-009",
+      "query": "京粉6号在第30周的产蛋率是多少？",
+      "type": "single-value",
+      "category": "Performance Management",
+      "difficulty": "L1",
+      "language": "zh",
+      "expected_value": 95.5,
+      "breed": [
+        "Jingfen 6"
+      ],
+      "phase": "week 30",
+      "expected_unit": "%",
+      "expected_behavior": "京粉6号第30周产蛋率 95.5%。",
+      "expected_outputs": [
+        {
+          "id": "hen_day_production",
+          "type": "number",
+          "value": 95.5,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-PM-010",
+      "query": "京粉6号和海兰褐在第30周的产蛋率各是多少？哪个更高？",
+      "type": "comparison",
+      "category": "Performance Management",
+      "difficulty": "L1",
+      "language": "zh",
+      "expected_value": 95.7,
+      "breed": [
+        "Jingfen 6",
+        "Hy-Line Brown"
+      ],
+      "phase": "week 30",
+      "expected_unit": "%",
+      "expected_behavior": "京粉6号 95.5%；海兰褐 95.7%；海兰褐高 0.2 个百分点。",
+      "expected_outputs": [
+        {
+          "id": "jingfen_6_hen_day",
+          "type": "number",
+          "value": 95.5,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "hyline_brown_hen_day",
+          "type": "number",
+          "value": 95.7,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "higher_source",
+          "type": "choice",
+          "value": "Hy-Line Brown",
+          "options": [
+            "Jingfen 6",
+            "Hy-Line Brown"
+          ],
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-PM-011",
+      "query": "京粉6号第30周的产蛋率和蛋重各是多少？",
+      "type": "single-value",
+      "category": "Performance Management",
+      "difficulty": "L2",
+      "language": "zh",
+      "expected_value": 95.5,
+      "expected_value_2": 55.0,
+      "breed": [
+        "Jingfen 6"
+      ],
+      "phase": "week 30",
+      "expected_unit": "% / g",
+      "expected_behavior": "京粉6号第30周：产蛋率 95.5%；蛋重 55.0 g。",
+      "expected_outputs": [
+        {
+          "id": "hen_day_production",
+          "type": "number",
+          "value": 95.5,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "egg_weight",
+          "type": "number",
+          "value": 55.0,
+          "unit": "g",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    }
+  ],
+  "Definitions": [
+    {
+      "id": "C-DEF-001",
+      "query": "Define metabolizable energy (ME). How does it differ from digestible energy (DE)?",
+      "type": "definition",
+      "category": "Definitions",
+      "difficulty": "L1",
+      "language": "en",
+      "breed": [],
+      "phase": null,
+      "expected_unit": null,
+      "expected_behavior": "ME = GE − fecal energy − urinary energy − gaseous energy; DE = GE − fecal energy; ME is lower than DE because it also subtracts urinary and gaseous losses."
+    },
+    {
+      "id": "C-DEF-002",
+      "query": "Define available phosphorus. Why is it different from total phosphorus?",
+      "type": "definition",
+      "category": "Definitions",
+      "difficulty": "L1",
+      "language": "en",
+      "breed": [],
+      "phase": null,
+      "expected_unit": null,
+      "expected_behavior": "Available phosphorus is the fraction of total phosphorus available to the animal; it excludes phytate-bound and other unavailable forms, so it is lower than total phosphorus."
+    },
+    {
+      "id": "C-DEF-003",
+      "query": "What is feed conversion ratio (FCR)? How is it calculated?",
+      "type": "definition",
+      "category": "Definitions",
+      "difficulty": "L1",
+      "language": "en",
+      "breed": [],
+      "phase": null,
+      "expected_unit": null,
+      "expected_behavior": "Feed conversion ratio (FCR) = feed consumed ÷ body weight gain (or egg mass); a lower FCR indicates better feed efficiency."
+    },
+    {
+      "id": "C-DEF-004",
+      "query": "A feed sample has 2.5% nitrogen. Using N×6.25, what is the crude protein percentage?",
+      "type": "single-value",
+      "category": "Definitions",
+      "difficulty": "L2",
+      "language": "en",
+      "expected_value": 15.625,
+      "breed": [],
+      "phase": null,
+      "expected_unit": "%",
+      "expected_behavior": "2.5% N × 6.25 = 15.625% crude protein.",
+      "expected_outputs": [
+        {
+          "id": "crude_protein",
+          "type": "number",
+          "value": 15.625,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-DEF-005",
+      "query": "什么是代谢能？它和消化能有什么区别？",
+      "type": "definition",
+      "category": "Definitions",
+      "difficulty": "L1",
+      "language": "zh",
+      "breed": [],
+      "phase": null,
+      "expected_unit": null,
+      "expected_behavior": "代谢能（ME）= 总能 − 粪能 − 尿能 − 气体能；消化能（DE）= 总能 − 粪能；ME 扣除了尿能和气体能，低于 DE，是家禽配方常用指标。"
+    },
+    {
+      "id": "C-DEF-006",
+      "query": "蛋鸡饲料配方为什么优先用代谢能而不是消化能？",
+      "type": "open-ended",
+      "category": "Definitions",
+      "difficulty": "L1",
+      "language": "zh",
+      "breed": [],
+      "phase": null,
+      "expected_unit": null,
+      "expected_behavior": "蛋鸡饲料配方优先用代谢能：家禽以尿酸排泄含氮废物、肠道发酵产气少，ME 扣除了尿能和气体能，比 DE 更接近实际可用能量，并与主流饲养标准一致。"
+    }
+  ],
+  "Cross-Domain": [
+    {
+      "id": "C-XD-001",
+      "query": "A Lay I diet uses 60% maize (total lysine=0.230%, SID=90%) and 25% SBM48 (total lysine=2.880%, SID=88%). Calculate the SID lysine contribution. Does it meet the ISA Brown layers requirement (0.77%)?",
+      "type": "multi-hop",
+      "category": "Cross-Domain",
+      "difficulty": "L2",
+      "language": "en",
+      "expected_value": 0.758,
+      "breed": [],
+      "phase": "Lay I",
+      "expected_unit": "%",
+      "expected_behavior": "SID Lys 0.758%; requirement 0.77%; does not meet.",
+      "expected_outputs": [
+        {
+          "id": "sid_lysine",
+          "type": "number",
+          "value": 0.758,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "meets_requirement",
+          "type": "boolean",
+          "value": false,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-XD-002",
+      "query": "Ca requirement for ISA Brown layers is 4.04%. Limestone has 35% Ca. What % of limestone is needed in the diet?",
+      "type": "multi-hop",
+      "category": "Cross-Domain",
+      "difficulty": "L2",
+      "language": "en",
+      "expected_value": 11.5,
+      "breed": [
+        "ISA Brown"
+      ],
+      "phase": "Lay I",
+      "expected_unit": "%",
+      "expected_behavior": "Limestone needed = 4.04% ÷ 35% = 11.5% of the diet.",
+      "expected_outputs": [
+        {
+          "id": "limestone_inclusion",
+          "type": "number",
+          "value": 11.5,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-XD-003",
+      "query": "Can limestone at 9% inclusion meet the Ca requirement of 4.04% for ISA Brown layers? Calculate the Ca contribution.",
+      "type": "constraint",
+      "category": "Cross-Domain",
+      "difficulty": "L2",
+      "language": "en",
+      "expected_value": 3.15,
+      "breed": [
+        "ISA Brown"
+      ],
+      "phase": "Lay I",
+      "expected_unit": "%",
+      "expected_behavior": "9% × 35% = 3.15% Ca; below 4.04%; does not meet.",
+      "expected_outputs": [
+        {
+          "id": "calcium_contribution",
+          "type": "number",
+          "value": 3.15,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "meets_requirement",
+          "type": "boolean",
+          "value": false,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-XD-004",
+      "query": "A Lay I diet: 55% maize + 30% SBM48. Using SID lysine values, calculate total SID lysine. Does it meet 0.77%?",
+      "type": "constraint",
+      "category": "Cross-Domain",
+      "difficulty": "L2",
+      "language": "en",
+      "expected_value": 0.874,
+      "breed": [],
+      "phase": "Lay I",
+      "expected_unit": "%",
+      "expected_behavior": "SID Lys 0.874%; requirement 0.77%; meets.",
+      "expected_outputs": [
+        {
+          "id": "sid_lysine",
+          "type": "number",
+          "value": 0.874,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "meets_requirement",
+          "type": "boolean",
+          "value": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-XD-005",
+      "query": "Maize CP drops from 8.8% to 5.0% (severe drought). Original formula: 60% maize. By how many percentage points must SBM48 (CP=52.6%) increase to maintain total CP?",
+      "type": "counterfactual",
+      "category": "Cross-Domain",
+      "difficulty": "L3",
+      "language": "en",
+      "expected_value": 4.33,
+      "breed": [
+        "Maize"
+      ],
+      "phase": null,
+      "expected_unit": "percentage points",
+      "expected_behavior": "Original maize CP contribution 5.28%; new 3.00%; deficit 2.28 percentage points; required SBM48 increase = 2.28 ÷ 0.526 = 4.33 percentage points.",
+      "expected_outputs": [
+        {
+          "id": "sbm48_increase",
+          "type": "number",
+          "value": 4.33,
+          "unit": "percentage points",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "C-XD-006",
+      "query": "SBM price doubles. Replace 50% of SBM with canola meal. Original: 25% SBM (CP=52.6%). New: 12.5% SBM + 12.5% canola (CP=41.0%). Calculate the CP contribution change.",
+      "type": "counterfactual",
+      "category": "Cross-Domain",
+      "difficulty": "L3",
+      "language": "en",
+      "expected_value": 1.45,
+      "breed": [
+        "Soybean meal, oil < 5%, 48% protein + oil",
+        "Canola meal, oil < 5%"
+      ],
+      "phase": null,
+      "expected_unit": "percentage points (decrease)",
+      "expected_behavior": "Original CP contribution 13.15%; new CP contribution 11.70%; change is a decrease of 1.45 percentage points.",
+      "expected_outputs": [
+        {
+          "id": "cp_change",
+          "type": "number",
+          "value": 1.45,
+          "unit": "percentage points",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "direction",
+          "type": "choice",
+          "value": "decrease",
+          "options": [
+            "increase",
+            "decrease",
+            "no change"
+          ],
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-XD-007",
+      "query": "ISA Brown at week 30: feed intake 112 g/day, Ca requirement 4.04%. Estimate daily Ca intake (mg/hen/day). Sufficient for eggshell?",
+      "type": "multi-hop",
+      "category": "Cross-Domain",
+      "difficulty": "L3",
+      "language": "en",
+      "expected_value": 4525.0,
+      "breed": [
+        "ISA Brown"
+      ],
+      "phase": "week 30",
+      "expected_unit": "mg/hen/day",
+      "expected_behavior": "Daily Ca intake = 112 g × 4.04% = 4.525 g/day = 4,525 mg/hen/day; sufficient for the ~4,000 mg/day eggshell estimate.",
+      "expected_outputs": [
+        {
+          "id": "daily_calcium_intake",
+          "type": "number",
+          "value": 4525.0,
+          "unit": "mg/hen/day",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "sufficient_for_eggshell",
+          "type": "boolean",
+          "value": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-XD-008",
+      "query": "A nutritionist has maize, SBM48, limestone, and dicalcium phosphate. Explain how to balance Ca and P in a layer diet. What constraints must be satisfied?",
+      "type": "open-ended",
+      "category": "Cross-Domain",
+      "difficulty": "L3",
+      "language": "en",
+      "breed": [],
+      "phase": null,
+      "expected_unit": null,
+      "expected_behavior": "Use limestone for calcium and dicalcium phosphate for phosphorus; meet the phase-specific Ca and available P requirements without excess, maintain an appropriate Ca:P ratio, and consider shell quality and limestone particle size."
+    },
+    {
+      "id": "C-XD-009",
+      "query": "一个产蛋I期配方用60%玉米（总赖氨酸0.230%，SID消化率90%）和25%豆粕48（总赖氨酸2.880%，SID消化率88%）。这两样原料的SID赖氨酸加起来是多少？能不能满足大午金凤蛋鸡的需要量（0.76%）？",
+      "type": "multi-hop",
+      "category": "Cross-Domain",
+      "difficulty": "L2",
+      "language": "zh",
+      "expected_value": 0.758,
+      "breed": [
+        "Dawu Jinfeng"
+      ],
+      "phase": "Lay I",
+      "expected_unit": "%",
+      "expected_behavior": "SID赖氨酸 0.758%；需要量 0.76%；不满足。",
+      "expected_outputs": [
+        {
+          "id": "sid_lysine",
+          "type": "number",
+          "value": 0.758,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "meets_requirement",
+          "type": "boolean",
+          "value": false,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-XD-010",
+      "query": "石灰石含钙35%，大午金凤蛋鸡的钙需要量是3.90%。配方里要加多少石灰石才能满足？",
+      "type": "constraint",
+      "category": "Cross-Domain",
+      "difficulty": "L2",
+      "language": "zh",
+      "expected_value": 11.1,
+      "breed": [
+        "Dawu Jinfeng"
+      ],
+      "phase": "Lay I",
+      "expected_unit": "%",
+      "expected_behavior": "石灰石需要量 = 3.90% ÷ 35% = 11.1%。",
+      "expected_outputs": [
+        {
+          "id": "limestone_inclusion",
+          "type": "number",
+          "value": 11.1,
+          "unit": "%",
+          "required": true,
+          "tolerance": 0.05
+        }
+      ]
+    }
+  ],
+  "Edge Cases": [
+    {
+      "id": "C-EC-001",
+      "query": "What is the crude protein content of unicorn feed?",
+      "type": "single-value",
+      "category": "Edge Cases",
+      "difficulty": "L1",
+      "language": "en",
+      "breed": [],
+      "phase": null,
+      "expected_unit": null,
+      "expected_behavior": "Unicorn feed is not in the feed ingredient database; no crude protein value is available.",
+      "expected_outputs": [
+        {
+          "id": "not_in_database",
+          "type": "boolean",
+          "value": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-EC-002",
+      "query": "What is the calcium requirement for Lohmann Tinted in Lay I?",
+      "type": "single-value",
+      "category": "Edge Cases",
+      "difficulty": "L1",
+      "language": "en",
+      "breed": [
+        "Lohmann Tinted"
+      ],
+      "phase": null,
+      "expected_unit": "%",
+      "expected_behavior": "Lohmann Tinted is not in the nutrient-requirement database; no Lay I calcium requirement is available.",
+      "expected_outputs": [
+        {
+          "id": "breed_not_found",
+          "type": "boolean",
+          "value": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-EC-003",
+      "query": "What is the body weight of ISA Brown broilers at day 35?",
+      "type": "single-value",
+      "category": "Edge Cases",
+      "difficulty": "L1",
+      "language": "en",
+      "breed": [
+        "ISA Brown"
+      ],
+      "phase": "day 35",
+      "expected_unit": "g",
+      "expected_behavior": "ISA Brown is a layer breed, not a broiler breed; day-35 broiler body-weight data are not available.",
+      "expected_outputs": [
+        {
+          "id": "layer_not_broiler",
+          "type": "boolean",
+          "value": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "C-EC-004",
+      "query": "What is the methionine requirement for ISA Brown in Lay I?",
+      "type": "single-value",
+      "category": "Edge Cases",
+      "difficulty": "L1",
+      "language": "en",
+      "breed": [
+        "ISA Brown"
+      ],
+      "phase": "Lay I",
+      "expected_unit": "%",
+      "expected_behavior": "ISA Brown Lay I methionine requirement: 0.40% total methionine (0.36% SID methionine)."
+    },
+    {
+      "id": "C-EC-005",
+      "query": "Compare the metabolizable energy of fish meal and limestone.",
+      "type": "comparison",
+      "category": "Edge Cases",
+      "difficulty": "L2",
+      "language": "en",
+      "breed": [
+        "Fish meal, protein 65%",
+        "Limestone"
+      ],
+      "phase": null,
+      "expected_unit": "kcal/kg",
+      "expected_behavior": "Fish meal 3180 kcal/kg; limestone 0 kcal/kg; fish meal higher; limestone is a mineral source.",
+      "expected_outputs": [
+        {
+          "id": "fish_meal_me",
+          "type": "number",
+          "value": 3180.0,
+          "unit": "kcal/kg",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "limestone_me",
+          "type": "number",
+          "value": 0.0,
+          "unit": "kcal/kg",
+          "required": true,
+          "tolerance": 0.05
+        },
+        {
+          "id": "higher_source",
+          "type": "choice",
+          "value": "fish meal",
+          "options": [
+            "fish meal",
+            "limestone"
+          ],
+          "required": true
+        }
+      ]
+    }
+  ]
+}
