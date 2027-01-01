@@ -142,7 +142,7 @@ class SynthesisAgent:
         if not poultry_db:
             return ""
 
-        # `Config.RAG_K` is the single source of truth.
+        # `Config.RAG_K` is the single source of truth (manuscript reported k=1).
         rag_results = poultry_db.search(query, k=Config.RAG_K)
         if not rag_results:
             return ""

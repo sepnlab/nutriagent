@@ -66,6 +66,6 @@ The layer-hen corpus is not redistributed because some source terms do not
 clearly permit redistribution. Raw expert workbooks, expert identifiers,
 name/label maps, coding keys, per-query expert scores,
 internal audit reports, and audit logs are not part of the public release.
-De-identified scores and audit records are available on reasonable request,
-subject to confidentiality and privacy requirements. See
+De-identified scores and audit records are available to the editor and reviewers
+on reasonable request, subject to confidentiality and privacy requirements. See
 `DATA_ACCESS.md` for the complete access map.

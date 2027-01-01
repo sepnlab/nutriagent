@@ -1,7 +1,7 @@
 # Data and code access
 
 This repository is the public code and query release for the NutriAgent
-manuscript (v1.0.3). It is not a full data release. This file maps the
+manuscript (v1.0.5). It is not a full data release. This file maps the
 reproducibility items described in the manuscript to their access status.
 
 ## Public in this repository
@@ -36,7 +36,7 @@ Reported generation settings are temperature 0.0 and thinking disabled;
 NutriAgent generation used a 200-token output limit and the standalone
 baselines used 512 tokens. Evaluator calls used 8192 tokens. The local NLI
 checkpoint is pinned to base revision `8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c`.
-Per-model list prices are in `config/pricing.yaml`. The curated query
+Per-model list prices are in Supplementary Table S6a. The curated query
 JSON includes a reference answer (`expected_behavior`) for all 54 queries and
 structured required-output slots (`expected_outputs`) for 43 queries,
 including all 36 numeric queries; legacy `expected_value` fields are retained. The 195-query
@@ -53,14 +53,14 @@ confidentiality, privacy, and source-licensing conditions:
 - the frozen model lock and run manifest, including model-file SHA256 hashes;
   public model IDs and generation settings are in `config/models.yaml` and
   `config/settings.yaml`;
-- row-level provenance records for the layer-hen corpus, where the
+- row-level provenance records underlying Supplementary Table S2, where the
   original source terms permit sharing.
 
 ## Not redistributed
 
 - The layer-hen corpus, because some source terms do not clearly permit
-  redistribution. Dataset-level provenance and unresolved fields are not
-  included in this release.
+  redistribution. Dataset-level provenance and unresolved fields are reported
+  in Supplementary Table S2 (per-breed mapping in Table S2b).
 - Raw expert workbooks and expert identifiers, which contain identifying
   information.
 - Name/label maps, coding keys, API keys, logs, and internal audit reports.
