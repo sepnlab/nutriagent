@@ -54,7 +54,11 @@ confidentiality, privacy, and source-licensing conditions:
   public model IDs and generation settings are in `config/models.yaml` and
   `config/settings.yaml`;
 - row-level provenance records underlying Supplementary Table S2, where the
-  original source terms permit sharing.
+  original source terms permit sharing;
+- page-level manual excerpts for the 27 Chinese domestic-breed records, where
+  the original source terms permit sharing;
+- the 24-query external diagnostic set, available on reasonable request and
+  subject to its external authors' permission.
 
 ## Not redistributed
 
@@ -64,7 +68,5 @@ confidentiality, privacy, and source-licensing conditions:
 - Raw expert workbooks and expert identifiers, which contain identifying
   information.
 - Name/label maps, coding keys, API keys, logs, and internal audit reports.
-- The 24-query external diagnostic set, which requires permission from its
-  external authors.
 - The internal regression test suite, which depends on the non-redistributed
   corpus.
